@@ -1,0 +1,53 @@
+# Directory / content discovery wordlist for Vigolium's --fuzz-wordlist.
+# This is a small starter seed list. For real coverage, replace this file
+# with a proper list from SecLists, e.g.:
+#   Discovery/Web-Content/common.txt
+#   Discovery/Web-Content/raft-small-directories.txt
+# Download example (PowerShell):
+#   Invoke-WebRequest -Uri "https://raw.githubusercontent.com/danielmiessler/SecLists/master/Discovery/Web-Content/common.txt" -OutFile "wordlists\fuzz\common.txt"
+# One path per line. Lines starting with # are ignored by most fuzzers,
+# but check Vigolium's own handling if you see odd behavior with comments.
+admin
+admin/login
+login
+api
+api/v1
+api/v2
+config
+config.php
+backup
+backup.zip
+.env
+.git
+.git/config
+test
+debug
+uploads
+download
+users
+user
+account
+accounts
+settings
+dashboard
+console
+private
+internal
+staging
+old
+tmp
+temp
+logs
+log
+robots.txt
+sitemap.xml
+swagger
+swagger.json
+swagger-ui
+graphql
+health
+status
+metrics
+actuator
+phpinfo.php
+server-status

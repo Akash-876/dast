@@ -1,0 +1,13 @@
+langgraph>=0.2.0
+langchain-core>=0.3.0
+mcp>=1.0.0
+docker
+httpx
+typing_extensions
+fastapi
+uvicorn[standard]
+pydantic
+
+# Vigolium itself is NOT a pip package — it's run via Docker per call
+# (see mcp_servers/vigolium_mcp_server.py). One-time setup:
+#   docker pull j3ssie/vigolium:latest

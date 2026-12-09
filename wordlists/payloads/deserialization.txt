@@ -1,0 +1,10 @@
+# Deserialization payload notes / markers
+# One entry per line. Lines starting with # are ignored. Blank lines ignored.
+# These are mostly markers/hints since real gadget chains are
+# framework/library-specific — replace with real serialized payloads
+# generated for your target's stack (e.g. via ysoserial for Java,
+# phpggc for PHP) as needed.
+
+__reduce__ gadget chain marker (pickle, Python)
+O:8:"stdClass":0:{}
+rO0ABXNy

